@@ -1,5 +1,5 @@
 'use strict';
-/* GeoParquemet · Geo-Ruta 1 — geotour con GPS. App desarrollada por Carlos Venegas. */
+/* GeoParquemet · Geo-Ruta 1 — geotour con GPS. App desarrollada por Terralabia. */
 
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];

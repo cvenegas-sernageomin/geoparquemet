@@ -2,7 +2,7 @@
 
 ## Lo que cubre la licencia CC BY-NC 4.0
 
-© 2026 Carlos Venegas Benavides y Felipe Fuentes.
+© 2026 Terralabia (terralabia@proton.me) y Felipe Fuentes.
 
 Este trabajo está bajo la licencia [Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.es). El texto legal completo está en [LICENSE](LICENSE).
 

@@ -2,7 +2,7 @@
 
 PWA de geotour con GPS por los 8 geositios de la Geo-Ruta 1 del Parque Metropolitano de Santiago (proyecto GEOPARQUEMET, Unidad de Geopatrimonio, Sernageomin).
 
-App desarrollada por Carlos Venegas.
+App desarrollada por Terralabia (terralabia@proton.me).
 
 - **En terreno:** guía con GPS y brújula hacia el siguiente geositio. Al llegar (a 35 m o menos) sella el pasaporte, vibra y reproduce la narración.
 - **Virtual:** fichas con fotos original/interpretada en comparador deslizante, narración con resaltado del párrafo, modelos 3D (Sketchfab), videos, Street View y glosario (41 términos).
@@ -23,4 +23,4 @@ Para probar el GPS en local, agrega `?sim=lat,lon` a la URL. Desde la consola ta
 
 ## Licencia y cita
 
-El código, la realidad aumentada, las traducciones y el cuestionario son © 2026 Carlos Venegas Benavides y Felipe Fuentes, bajo licencia [CC BY-NC 4.0](LICENSE): se pueden compartir y adaptar citando a los autores, sin fines comerciales. El contenido geológico (textos, fotografías, videos, modelos 3D y capas) es del proyecto GEOPARQUEMET, Unidad de Geopatrimonio, Sernageomin, y conserva sus derechos. El detalle y la forma de citar están en [LICENCIA.md](LICENCIA.md) y [CITATION.cff](CITATION.cff).
+El código, la realidad aumentada, las traducciones y el cuestionario son © 2026 Terralabia y Felipe Fuentes, bajo licencia [CC BY-NC 4.0](LICENSE): se pueden compartir y adaptar citando a los autores, sin fines comerciales. El contenido geológico (textos, fotografías, videos, modelos 3D y capas) es del proyecto GEOPARQUEMET, Unidad de Geopatrimonio, Sernageomin, y conserva sus derechos. El detalle y la forma de citar están en [LICENCIA.md](LICENCIA.md) y [CITATION.cff](CITATION.cff).
